@@ -1,0 +1,64 @@
+Python Notes
+
+Python is a popular programming language known for being simple and readable.
+It is widely used for web development, automation, data analysis, artificial intelligence, and scripting.
+
+Important Python Ideas
+
+1. Variables
+Variables store data values.
+Example:
+name = "Ali"
+
+2. Data Types
+Common data types in Python include:
+- string
+- integer
+- float
+- boolean
+- list
+- dictionary
+
+3. Functions
+Functions let us group reusable code together.
+Example:
+def greet(name):
+    return f"Hello, {name}"
+
+4. Loops
+Loops repeat code.
+Python mainly uses:
+- for loops
+- while loops
+
+5. Conditions
+Conditions let programs make decisions.
+Example keywords:
+- if
+- elif
+- else
+
+6. Lists
+Lists store multiple values in order.
+Example:
+fruits = ["apple", "banana", "mango"]
+
+7. Dictionaries
+Dictionaries store data in key-value pairs.
+Example:
+student = {"name": "Sara", "age": 20}
+
+8. Libraries
+Python has many libraries that make development faster.
+Examples include:
+- requests
+- pandas
+- numpy
+- flask
+- langchain
+
+Why Python is Popular
+
+Python is beginner-friendly.
+Its syntax is easier to read than many other languages.
+It also has a large community and a huge ecosystem of libraries.

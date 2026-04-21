@@ -1,0 +1,99 @@
+LangChain Learning Notes
+
+LangChain is a framework that helps developers build applications using large language models (LLMs).
+It provides tools for prompts, chains, memory, retrieval, and agents.
+
+Important LangChain Concepts
+
+1. LLM
+An LLM is the model that generates text.
+Example: ChatOpenAI can be used to talk to a model through an API.
+
+2. Prompt
+A prompt is the instruction we send to the model.
+A good prompt gives clear direction and improves the response quality.
+
+3. PromptTemplate
+PromptTemplate lets us create reusable prompts with variables.
+Example:
+Explain {topic} in simple words.
+
+4. ChatPromptTemplate
+ChatPromptTemplate structures prompts like a real conversation.
+It usually contains:
+- a system message
+- a human message
+
+The system message sets behavior.
+The human message contains the user question.
+
+5. Output Parser
+An output parser changes the model response into a cleaner format.
+StrOutputParser returns plain text instead of a message object.
+
+6. Chain
+A chain connects multiple steps together.
+Example:
+prompt | llm | StrOutputParser()
+
+This means:
+- create the prompt
+- send it to the model
+- parse the result into text
+
+7. Memory
+Memory helps a chat application remember previous conversation.
+Without memory, the model only sees the current message.
+With memory, it can understand follow-up questions.
+
+8. RAG
+RAG means Retrieval-Augmented Generation.
+It works in two main steps:
+- retrieve useful information
+- generate an answer using that information
+
+RAG is useful when we want the model to answer from our own documents.
+
+9. Embeddings
+Embeddings convert text into numbers.
+These numbers help compare meaning between texts.
+
+10. Vector Store
+A vector store saves embeddings and helps find similar documents.
+This makes retrieval based on meaning instead of only exact words.
+
+Why RAG is Useful
+
+RAG helps reduce hallucinations.
+It gives the model real context before answering.
+It is useful for question answering, company documents, notes, PDFs, and knowledge bases.
+
+Simple RAG Flow
+
+Step 1:
+Load documents.
+
+Step 2:
+Convert documents into embeddings.
+
+Step 3:
+Store them for retrieval.
+
+Step 4:
+Ask a question.
+
+Step 5:
+Retrieve the most relevant document chunks.
+
+Step 6:
+Send the retrieved context to the model.
+
+Step 7:
+Generate the final answer.
+
+Best Practice
+
+If the answer is not in the provided context, the model should say:
+I do not know based on the provided context.
+
+This makes the RAG system safer and more trustworthy.

@@ -1,0 +1,42 @@
+AI Notes
+
+Artificial Intelligence, or AI, is a field of computer science focused on creating systems that can perform tasks that normally require human intelligence.
+
+Common AI Tasks
+
+1. Text generation
+AI can write text, answer questions, summarize information, and translate languages.
+
+2. Image recognition
+AI can identify objects, faces, and patterns in images.
+
+3. Speech processing
+AI can convert speech to text and text to speech.
+
+4. Recommendation systems
+AI can suggest movies, products, songs, or videos based on user behavior.
+
+5. Prediction
+AI can analyze data and predict future outcomes.
+
+Machine Learning
+
+Machine learning is a branch of AI where systems learn from data instead of being explicitly programmed for every rule.
+
+Large Language Models
+
+Large language models, or LLMs, are AI models trained on a huge amount of text.
+They can answer questions, generate text, and assist with many language tasks.
+
+Examples of AI Use Cases
+
+- chatbots
+- virtual assistants
+- medical support systems
+- fraud detection
+- smart search
+
+Why AI Matters
+
+AI helps automate tasks, improve decision-making, and build smarter applications.
+It is used in education, healthcare, business, finance, and software development.
